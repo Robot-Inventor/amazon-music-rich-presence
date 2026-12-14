@@ -15,7 +15,7 @@
   },
   "type": "module",
   "scripts": {
-    "lint": "oxlint --type-check src scripts",
+    "lint": "knip && oxlint --type-check src scripts",
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
     "build": "vite build && electrobun build --env=stable",
