@@ -1,5 +1,6 @@
 {
     "$schema": "https://unpkg.com/knip@6/schema.json",
+    "tsrs": true,
     "project": ["src/**", "scripts/**"],
     "entry": ["src/bun/index.ts"]
 }
