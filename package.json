@@ -48,7 +48,7 @@
     "@vitejs/plugin-react": "^6.1.1",
     "concurrently": "^10.0.5",
     "devtools-protocol": "^0.0.1770789",
-    "electrobun": "^2.0.1",
+    "electrobun": "^2.0.8",
     "knip": "^6.56.0",
     "lucide-react": "^1.41.0",
     "oxc-transform-react": "^0.162.0",
