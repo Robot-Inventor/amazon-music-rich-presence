@@ -39,7 +39,7 @@
     "@robot-inventor/oxlint-config": "^2.2.1",
     "@robot-inventor/tsconfig-base": "^7.2.0",
     "@types/auto-launch": "^5.0.5",
-    "@types/bun": "^1.4.1",
+    "@types/bun": "^1.4.5",
     "@types/react": "^19.2.18",
     "@types/react-dom": "^19.2.7",
     "@types/winreg": "^1.2.36",
