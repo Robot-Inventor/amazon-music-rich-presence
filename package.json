@@ -33,7 +33,7 @@
     "winreg": "^1.2.5"
   },
   "devDependencies": {
-    "@base-ui/react": "^1.9.0",
+    "@base-ui/react": "^1.10.0",
     "@changesets/changelog-github": "^2.0.1",
     "@changesets/cli": "^3.2.0",
     "@robot-inventor/oxlint-config": "^2.2.2",
