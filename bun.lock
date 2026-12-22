@@ -26,7 +26,7 @@
         "@vanilla-extract/vite-plugin": "^5.2.6",
         "@vitejs/plugin-react": "^6.3.1",
         "concurrently": "^10.1.0",
-        "devtools-protocol": "^0.0.1778351",
+        "devtools-protocol": "^0.0.1779893",
         "electrobun": "^2.0.8",
         "knip": "^6.56.2",
         "lucide-react": "^1.94.0",
@@ -718,7 +718,7 @@
 
     "detect-libc": ["detect-libc@2.1.2", "", {}, "sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ=="],
 
-    "devtools-protocol": ["devtools-protocol@0.0.1778351", "", {}, "sha512-5OnXmMeyq6xDymZ0pUUU1oQ8hBFb9Rle3LhPWBuXj7POCmMr+3WSoUikA/1uC7IR7JslyEI7+T9BodrPe5yy4g=="],
+    "devtools-protocol": ["devtools-protocol@0.0.1779893", "", {}, "sha512-C1nt/tGSKi+xtWE5oYn3FM0Cjx5rE3By0P0GNGB2lCN34Pz9/PXF1N/9DLGfXj86SCNKJdrjCNKZJRWkcsrEzQ=="],
 
     "discord-api-types": ["discord-api-types@0.38.55", "", {}, "sha512-ytuaRTzdnHUCXJ6KjL9MrItQX0xKncBKEeYI1Bst4+ud47eejH3cG6gaesYakjpPcUhh68XYS2YwGq3mmujFsA=="],
 
