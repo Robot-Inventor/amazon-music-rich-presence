@@ -52,7 +52,7 @@
     "knip": "^6.57.0",
     "lucide-react": "^1.94.0",
     "oxc-transform-react": "^0.164.0",
-    "oxfmt": "^0.83.0",
+    "oxfmt": "^0.84.0",
     "oxlint": "^1.99.0",
     "oxlint-plugin-react-doctor": "^0.9.23",
     "the-new-css-reset": "^1.11.3",
