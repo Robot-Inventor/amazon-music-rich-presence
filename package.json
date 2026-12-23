@@ -49,7 +49,7 @@
     "concurrently": "^10.1.0",
     "devtools-protocol": "^0.0.1779893",
     "electrobun": "^2.0.8",
-    "knip": "^6.57.0",
+    "knip": "^6.58.0",
     "lucide-react": "^1.95.0",
     "oxc-transform-react": "^0.164.0",
     "oxfmt": "^0.84.0",
