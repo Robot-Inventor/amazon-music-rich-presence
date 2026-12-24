@@ -47,7 +47,7 @@
     "@vanilla-extract/vite-plugin": "^5.2.6",
     "@vitejs/plugin-react": "^6.4.0",
     "concurrently": "^10.1.0",
-    "devtools-protocol": "^0.0.1779893",
+    "devtools-protocol": "^0.0.1781925",
     "electrobun": "^2.0.8",
     "knip": "^6.57.0",
     "lucide-react": "^1.95.0",
